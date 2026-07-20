@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card · Neo-Brutalism</title>
+
+    <!-- Google Font: Lexend cho nét đậm dày, ấn tượng -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="profile-card" role="main" aria-labelledby="profile-title">
+      <!-- Header -->
+      <header class="card-header">
+        <div class="avatar-wrapper">
+          <div class="avatar" aria-hidden="true">LTW</div>
+        </div>
+        <h1 id="profile-title" class="card-title">
+          <span class="highlight">Đội hình</span> Lập trình Web
+        </h1>
+        <h2 class="card-subtitle">MHX UIT 2026</h2>
+      </header>
+
+      <!-- Mô tả -->
+      <section class="card-body">
+        <p class="card-description">
+          Tại Lập trình Web chúng mình có Khóa học Lập trình Web cơ bản, Company
+          Tour giúp khám phá môi trường doanh nghiệp, cùng các hoạt động dạy học
+          cho các em nhỏ phối hợp với đội hình Vì Đàn Em. Đây là nơi để học hỏi,
+          trải nghiệm và lan tỏa giá trị trong MHX UIT 2026.
+        </p>
+      </section>
+
+      <!-- Nút hành động -->
+      <nav class="card-actions" aria-label="Hành động chính">
+        <button class="btn btn-primary" id="btnJoin">Tham gia ngay</button>
+        <button class="btn btn-secondary" id="btnExplore">Khám phá</button>
+      </nav>
+
+      <!-- Footer icons -->
+      <footer class="card-footer" aria-label="Biểu tượng tương tác">
+        <a href="#" aria-label="Code" class="icon-link" data-tooltip="Code">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m18 16 4-4-4-4" />
+            <path d="m6 8-4 4 4 4" />
+            <path d="m14.5 4-5 16" />
+          </svg>
+        </a>
+        <a href="#" aria-label="Star" class="icon-link" data-tooltip="Star">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+            />
+          </svg>
+        </a>
+        <a
+          href="#"
+          aria-label="Thumbs Up"
+          class="icon-link"
+          data-tooltip="Thích"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 10v12" />
+            <path
+              d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"
+            />
+          </svg>
+        </a>
+        <a
+          href="#"
+          aria-label="Message Heart"
+          class="icon-link"
+          data-tooltip="Yêu thích"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+            <path
+              d="M15.8 9.2a2.5 2.5 0 0 0-3.5 0l-.3.4-.3-.4a2.5 2.5 0 1 0-3.6 3.5l3.9 3.9 3.9-3.9a2.5 2.5 0 0 0 0-3.5Z"
+            />
+          </svg>
+        </a>
+      </footer>
+    </main>
+
+    <!-- Link JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>

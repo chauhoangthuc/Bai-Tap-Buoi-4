@@ -1,0 +1,513 @@
+/* ========================================================
+   NEO-BRUTALISM – COLOR PALETTE
+   ======================================================== */
+:root {
+  /* Màu sắc tươi sáng, tương phản mạnh */
+  --color-bg: #f0f0f0;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fde047;
+  --color-primary: #3b82f6;
+  --color-primary-dark: #2563eb;
+  --color-secondary: #ec4899;
+  --color-secondary-dark: #db2777;
+  --color-accent: #f97316;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-text-primary: #000000;
+  --color-text-secondary: #1f2937;
+  --color-text-muted: #4b5563;
+
+  /* Hard Shadow System */
+  --shadow-hard: 4px 4px 0px 0px #000000;
+  --shadow-hard-hover: 2px 2px 0px 0px #000000;
+  --shadow-hard-active: 0px 0px 0px 0px #000000;
+  --shadow-hard-card: 6px 6px 0px 0px #000000;
+
+  /* Borders */
+  --border-thick: 2px solid #000000;
+  --border-thick-alt: 3px solid #000000;
+
+  /* Radius – vuông vức, bo góc nhẹ */
+  --radius-card: 8px;
+  --radius-avatar: 8px;
+  --radius-button: 4px;
+  --radius-icon: 4px;
+
+  /* Typography */
+  --font-family: "Lexend", "Segoe UI", system-ui, sans-serif;
+
+  /* Transition */
+  --transition-brutal: all 0.12s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ---------- RESET & NỀN ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: var(--font-family);
+  background: var(--color-bg);
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(0, 0, 0, 0.02) 0px,
+    rgba(0, 0, 0, 0.02) 2px,
+    transparent 2px,
+    transparent 8px
+  );
+  position: relative;
+}
+
+/* ---------- CARD CHÍNH – Neo-Brutal ---------- */
+.profile-card {
+  max-width: 400px;
+  width: 100%;
+  padding: 36px 28px 24px;
+  background: var(--color-surface);
+  border: var(--border-thick);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-hard-card);
+  transition: var(--transition-brutal);
+  position: relative;
+}
+
+.profile-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px 0px #000000;
+}
+
+/* Block màu trang trí góc (phong cách Brutalist) */
+.profile-card::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  width: 40px;
+  height: 40px;
+  background: var(--color-secondary);
+  border: var(--border-thick);
+  border-radius: 0 0 4px 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.profile-card::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  right: -8px;
+  width: 40px;
+  height: 40px;
+  background: var(--color-primary);
+  border: var(--border-thick);
+  border-radius: 4px 0 0 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ---------- HEADER ---------- */
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 18px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Avatar – Neo-Brutal */
+.avatar-wrapper {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: var(--radius-avatar);
+  background: var(--color-primary);
+  border: var(--border-thick-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family);
+  font-size: 32px;
+  font-weight: 900;
+  color: var(--color-white);
+  letter-spacing: 1px;
+  box-shadow: var(--shadow-hard);
+  transition: var(--transition-brutal);
+  user-select: none;
+  cursor: default;
+  position: relative;
+  z-index: 2;
+}
+
+.avatar:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px #000000;
+}
+
+.avatar:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-hard-active);
+}
+
+/* Badge decoration (góc avatar) */
+.avatar-wrapper::after {
+  content: "✦";
+  position: absolute;
+  bottom: -6px;
+  right: -8px;
+  background: var(--color-secondary);
+  color: var(--color-white);
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  border: var(--border-thick);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 900;
+  box-shadow: var(--shadow-hard);
+  z-index: 3;
+}
+
+.card-title {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--color-text-primary);
+  text-align: center;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+
+.card-title .highlight {
+  background: var(--color-surface-alt);
+  padding: 0 8px;
+  border: var(--border-thick);
+  border-radius: 4px;
+  display: inline-block;
+  transform: rotate(-1deg);
+}
+
+.card-subtitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+  margin-top: 4px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+  background: var(--color-surface-alt);
+  display: inline-block;
+  padding: 2px 16px;
+  border: var(--border-thick);
+  border-radius: 4px;
+  transform: rotate(0.5deg);
+}
+
+/* ---------- MÔ TẢ ---------- */
+.card-body {
+  text-align: center;
+  margin-bottom: 22px;
+  position: relative;
+  z-index: 1;
+  padding: 0 4px;
+}
+
+.card-description {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  max-width: 100%;
+  margin: 0 auto;
+  letter-spacing: 0.2px;
+  border-left: 3px solid var(--color-primary);
+  padding-left: 14px;
+  text-align: left;
+}
+
+/* ---------- NHÓM NÚT – Hard Shadow ---------- */
+.card-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+.btn {
+  padding: 12px 28px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 800;
+  border: var(--border-thick-alt);
+  border-radius: var(--radius-button);
+  cursor: pointer;
+  transition: var(--transition-brutal);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  -webkit-tap-highlight-color: transparent;
+  position: relative;
+}
+
+/* Nút chính – Blue */
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+  box-shadow: var(--shadow-hard);
+}
+
+.btn-primary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px #000000;
+  background: var(--color-primary-dark);
+}
+
+.btn-primary:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-hard-active);
+}
+
+/* Nút phụ – Pink Neon */
+.btn-secondary {
+  background: var(--color-secondary);
+  color: var(--color-white);
+  box-shadow: var(--shadow-hard);
+}
+
+.btn-secondary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px #000000;
+  background: var(--color-secondary-dark);
+}
+
+.btn-secondary:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-hard-active);
+}
+
+/* ---------- FOOTER ICONS – Brutalist ---------- */
+.card-footer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 18px;
+  border-top: var(--border-thick);
+  position: relative;
+  z-index: 1;
+}
+
+.icon-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  transition: var(--transition-brutal);
+  text-decoration: none;
+  padding: 8px;
+  border: var(--border-thick);
+  border-radius: var(--radius-icon);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-hard);
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.icon-link svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2.5;
+  transition: var(--transition-brutal);
+  display: block;
+  stroke: var(--color-text-muted);
+}
+
+.icon-link:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px #000000;
+  background: var(--color-primary);
+  border-color: var(--color-black);
+}
+
+.icon-link:hover svg {
+  stroke: var(--color-white);
+}
+
+.icon-link:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-hard-active);
+}
+
+/* Tooltip – style Neo-Brutal */
+.icon-link::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-family);
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--color-white);
+  background: var(--color-black);
+  padding: 2px 12px;
+  border-radius: 2px;
+  opacity: 0;
+  transition: var(--transition-brutal);
+  pointer-events: none;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: 1px solid var(--color-black);
+}
+
+.icon-link:hover::after {
+  opacity: 1;
+  bottom: -36px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 24px 18px 20px;
+    border-radius: 6px;
+  }
+
+  .profile-card::before,
+  .profile-card::after {
+    width: 28px;
+    height: 28px;
+  }
+
+  .avatar {
+    width: 80px;
+    height: 80px;
+    font-size: 26px;
+  }
+
+  .avatar-wrapper::after {
+    width: 24px;
+    height: 24px;
+    font-size: 11px;
+    bottom: -4px;
+    right: -6px;
+  }
+
+  .card-title {
+    font-size: 20px;
+  }
+
+  .card-description {
+    font-size: 13px;
+    line-height: 1.7;
+    padding-left: 10px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 12px;
+    min-width: 100px;
+  }
+
+  .card-actions {
+    gap: 10px;
+  }
+
+  .card-footer {
+    gap: 14px;
+    padding-top: 14px;
+  }
+
+  .icon-link {
+    padding: 6px;
+  }
+
+  .icon-link svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .card-subtitle {
+    font-size: 12px;
+    padding: 2px 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .profile-card {
+    padding: 18px 12px 16px;
+    border-radius: 4px;
+  }
+
+  .card-description {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .btn {
+    padding: 8px 14px;
+    font-size: 11px;
+    min-width: 80px;
+  }
+
+  .card-footer {
+    gap: 10px;
+  }
+
+  .icon-link {
+    padding: 4px;
+  }
+
+  .icon-link svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+/* ---------- FOCUS (Accessibility) ---------- */
+.btn:focus-visible,
+.icon-link:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .btn-primary,
+  .btn-secondary {
+    border-width: 3px;
+  }
+  .icon-link {
+    border-width: 2.5px;
+  }
+}
+
+/* Reduce Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
