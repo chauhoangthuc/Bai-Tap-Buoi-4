@@ -12,6 +12,7 @@ Một profile card cá tính, phá cách theo phong cách Neo-Brutalism – dàn
 - [Tổng quan](#-tổng-quan)
 - [Tính năng nổi bật](#-tính-năng-nổi-bật)
 - [Công nghệ sử dụng](#-công-nghệ-sử-dụng)
+- [Link Demo](#-link-demo-trực-tiếp-deployed)
 - [Cấu trúc dự án](#-cấu-trúc-dự-án)
 - [Hướng dẫn cài đặt & sử dụng](#-hướng-dẫn-cài-đặt--sử-dụng)
 - [Tùy chỉnh giao diện](#-tùy-chỉnh-giao-diện)
@@ -98,6 +99,12 @@ profile-card-neo-brutalism/
 ├── script.js         # File JavaScript – tất cả tương tác và logic
 └── README.md        # Tài liệu hướng dẫn dự án (bạn đang đọc)
 ```
+
+## 🌍 Link Demo Trực Tiếp (Deployed)
+
+- **Frontend:** https://bai-tap-buoi-4-for-webdev.vercel.app/
+
+---
 
 ## 🚀 Hướng dẫn cài đặt & sử dụng
 
@@ -246,7 +253,7 @@ Vai trò: Senior Frontend Developer & UI/UX Designer
 | ----------- | -------------------------------- |
 | 📧 Email    | ltw@mhx.uit.edu.vn               |
 | 🌐 Website  | https://mhx.uit.edu.vn           |
-| 🐙 GitHub   | https://github.com/your-username |
+| 🐙 GitHub   | https://github.com/chauhoangthuc |
 | 📱 Facebook | https://facebook.com/mhx.uit     |
 
 ## 🙏 Lời cảm ơn
@@ -261,6 +268,3 @@ _"Học hỏi, trải nghiệm và lan tỏa giá trị"_
 ![License MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 ![Made with love](https://img.shields.io/badge/Made%20with-%E2%9D%A4-red?style=flat-square)
 ![Status Active](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
-
-> ⚠️ **Lưu ý:** Sau khi đẩy dự án lên GitHub, hãy thay `your-username/profile-card-neo-brutalism` ở toàn bộ badge phía trên (đầu file) bằng đường dẫn repo thật, và có thể thêm lại badge động dạng:
-> `https://img.shields.io/github/stars/<user>/<repo>?style=social` — badge này **chỉ hiển thị đúng khi repo đã public trên GitHub**, nếu repo chưa tồn tại hoặc đang private, ảnh sẽ hiện lỗi/vỡ như bạn gặp.
